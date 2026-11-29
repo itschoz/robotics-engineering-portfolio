@@ -149,6 +149,27 @@ PC의 ROS 2 애플리케이션에서 관절 명령을 생성하고, 동일한 �
 - 다른 개발자가 저장소의 설명을 보고 프로젝트 목적·구조·실행 방법을 이해할 수 있다.
 - 구현 완료, 실험 완료, 향후 계획을 명확하게 구분한다.
 
+## 2026-11-29 기준 진행 현황
+
+이 표는 최초 계획을 실제 학습 기록과 비교하기 위한 진행 현황이다. 계획된 주차가 지났더라도 실습하지 않은 항목은 완료로 간주하지 않는다.
+
+| 영역 | 현재 확인된 진도 | 남은 주요 작업 |
+|---|---|---|
+| ROS 2 Middleware | Node, Topic, Service, Action, Publisher/Subscriber, QoS 실습 기록 완료 | 필요 시 Launch 및 통합 복습 |
+| Robot Description | 6-DOF URDF, robot_state_publisher, JointState, RViz2 연결 확인 | Xacro, MuJoCo/MJCF 모델 및 물리 검증 |
+| Forward Kinematics | Python FK 함수와 대표 관절 자세 테스트 완료 | FK ROS 2 Node, Joint Limit 장시간 검증, TF 결과 비교 |
+| ros2_control | 이론과 구성 요소 정리 | Controller Manager, Hardware Interface, Broadcaster, Trajectory Controller 실습 |
+| STM32 Firmware | UART/GPIO/Timer/PWM/Encoder 및 패킷 설계 학습 범위 정리 | CubeIDE 프로젝트, UART 송수신, PWM, Encoder 실습 |
+| Integration | 시스템 구조 설계 단계 | ROS 2 ↔ UART ↔ STM32 또는 시뮬레이터 연결 |
+
+### 현재 우선순위
+
+1. Virtual Encoder의 Joint Limit 왕복 동작을 충분히 검증한다.
+2. FK를 ROS 2 Node로 연결하고 robot_state_publisher의 TF와 비교한다.
+3. MuJoCo에서 관절 모델과 움직임을 확인한다.
+4. ros2_control의 Controller Manager와 Hardware Interface 실습을 진행한다.
+5. STM32 UART 통신부터 시작해 PWM 및 Encoder로 확장한다.
+
 ## 주의: 학습 계획과 구현 사실은 구분한다
 
 이 로드맵은 목표 계획이다. 아직 설치하거나 실행하지 않은 항목은 완료로 표시하지 않는다. 각 실습 페이지에 환경, 명령어, 결과, 오류 및 수정 사항을 기록한다.
@@ -160,4 +181,3 @@ PC의 ROS 2 애플리케이션에서 관절 명령을 생성하고, 동일한 �
 3. 터미널 출력과 로그를 저장한다.
 4. 동작 원인과 실패 원인을 설명한다.
 5. Markdown으로 정리하고 GitHub에 커밋한다.
-
