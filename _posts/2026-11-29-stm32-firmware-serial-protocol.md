@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "임베디드 학습 기록 11 — STM32 Firmware와 Serial Protocol 설계"
-date: 2026-11-29 22:33:00 +0900
+date: 2026-11-29 21:33:00 +0900
 categories: [embedded, fundamentals]
 tags: [STM32, STM32CubeIDE, HAL, GPIO, UART, Timer, Interrupt, PWM, Encoder, ADC, SerialProtocol]
 excerpt: "ROS 2 PC 애플리케이션과 관절 제어 하드웨어를 연결하기 위해 STM32 HAL, UART, Timer, PWM, Encoder 및 직렬 통신 프로토콜의 학습 범위를 정리한다."
