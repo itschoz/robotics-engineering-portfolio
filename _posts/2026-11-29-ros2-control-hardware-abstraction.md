@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ROS 2 학습 기록 10 — ros2_control과 Hardware Abstraction"
-date: 2026-11-29 22:32:00 +0900
+date: 2026-11-29 21:32:00 +0900
 categories: [ros2, control]
 tags: [ROS2, ros2_control, ControllerManager, HardwareInterface, JointStateBroadcaster, JointTrajectoryController]
 excerpt: "ROS 2 제어 아키텍처에서 Controller Manager, Controller, Hardware Interface, Command Interface와 State Interface의 역할을 정리한다. 실습 전 이론 및 구현 계획을 포함한다."
