@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ROS 2 학습 기록 09 — Forward Kinematics와 Joint Limit 검증"
-date: 2026-11-29 22:30:00 +0900
+date: 2026-11-29 21:30:00 +0900
 categories: [ros2, fundamentals]
 tags: [ROS2, Humble, ForwardKinematics, FK, JointState, URDF, JointLimit, Transform]
 excerpt: "6-DOF 로봇의 관절 상태를 이용해 Tool Pose를 계산하는 Forward Kinematics를 구현하고, Joint Limit 및 ROS 2 연결의 남은 검증 항목을 정리한다."
