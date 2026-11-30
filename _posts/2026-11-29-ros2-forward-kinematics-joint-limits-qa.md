@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ROS 2 질문 노트 09 — FK, 좌표계, 관절 회전과 Joint Limit"
-date: 2026-11-29 22:31:00 +0900
+date: 2026-11-29 21:31:00 +0900
 categories: [ros2, learning-notes]
 tags: [ROS2, ForwardKinematics, CoordinateFrame, URDF, JointState, JointLimit, Transform]
 excerpt: "6-DOF FK를 구현하며 확인한 Base frame과 Local frame, 관절 회전의 위치 영향, Tool Orientation, Joint Limit 관련 질문을 정리한다."
